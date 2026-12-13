@@ -1,71 +1,112 @@
-# ⚙️ Bem-vindo(a) ao C# .NET Backend Hub!
+<div align="center"> <a href="https://github.com/Yuri-Sidney-Forjaz"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1400&color=3FB950&center=true&vCenter=true&width=940&height=50&lines=FORSYD+Systems+%E2%80%94+Engenharia+de+Software+Determin%C3%ADstica;Motores+Local-First+%E2%80%A2+Sistemas+de+Baixo+N%C3%ADvel+%E2%80%A2+Automa%C3%A7%C3%A3o+CLI;Especifica%C3%A7%C3%A3o+Formal+%E2%86%92+C%C3%B3digo+Audit%C3%A1vel+%E2%86%92+Zero+Depend%C3%AAncias+Ocultas" alt="FORSYD Systems" /> </a> </div>
 
-Esta organização é dedicada ao estudo e desenvolvimento de projetos em C# .NET, com foco total em **APIs, Sistemas Backend e Arquiteturas Modernas**. Os repositórios aqui representam uma jornada completa, desde os fundamentos da linguagem até a implementação de microsserviços, práticas de DevOps e segurança. O objetivo é criar um hub centralizado para explorar, aprender e construir soluções robustas e escaláveis com o ecossistema .NET.
+<div align="center"> <img src="https://img.shields.io/badge/Arquitetura-Local--First%20%26%20Determin%C3%ADstica-238636?style=flat-square&labelColor=161B22" alt="Arquitetura Local-First" /> <img src="https://img.shields.io/badge/N%C3%BAcleo-C%20%C2%B7%20Rust%20%C2%B7%20Python%20%C2%B7%20SQLite-30363D?style=flat-square&labelColor=161B22" alt="Núcleo Tecnológico" /> <img src="https://img.shields.io/badge/Linhagem-FORSYD--Academy%20(T0--T25)-30363D?style=flat-square&labelColor=161B22" alt="Linhagem Curricular" /> <img src="https://img.shields.io/badge/Versionamento-SemVer%202.0.0-30363D?style=flat-square&labelColor=161B22" alt="SemVer" /> <a href="https://github.com/Yuri-Sidney-Forjaz"> <img src="https://img.shields.io/badge/Mantenedor-Yuri%20Sidney%20Forjaz-58A6FF?style=flat-square&labelColor=161B22&logo=github&logoColor=white" alt="Mantenedor" /> </a> </div>
 
----
+<br>
 
-### Foco Principal
+# FORSYD Systems
 
-Os projetos nesta organização estão divididos nas seguintes áreas de conhecimento:
+Organização dedicada ao projeto e implementação de software de engenharia, motores de armazenamento *local-first*, protocolos binários, ferramentas de auditoria e núcleos de simulação numérica construídos para operação determinística e longevidade de código. Idealizada e mantida por [Yuri Sidney Forjaz](https://github.com/Yuri-Sidney-Forjaz).
 
-**Fundamentos e Lógica de Programação:** Exercícios para solidificar a base em matemática, física e sintaxe de C#.
-
-**Desenvolvimento de APIs & Sistemas Backend:** O núcleo da organização, com projetos para a construção de APIs RESTful, acesso a dados e lógica de negócios.
-
-**Arquiteturas Avançadas & Integração:** Projetos que exploram microsserviços, mensageria e comunicação entre sistemas distribuídos.
-
-**Qualidade, Performance & Segurança:** Foco em testes, otimização de performance, monitoramento e implementação de práticas de segurança essenciais.
-
-**DevOps & Boas Práticas:** Automação de pipelines CI/CD, containerização e ferramentas para garantir o ciclo de vida de um software de qualidade.
+> \[!NOTE\] **Fronteira Arquitetural no Ecossistema:** Enquanto a [FORSYD Academy](https://github.com/FORSYD-Academy) concentra o currículo formal e as implementações didáticas dos primeiros princípios (`T0`–`T25`), a **FORSYD Systems** reúne bibliotecas reutilizáveis, motores de persistência e ferramentas voltadas à aplicação operacional. Cada repositório é publicado publicamente apenas após atingir estabilidade de especificação e cobertura determinística de testes.
 
 ---
 
-### 🛠️ Principais Ferramentas e Tecnologias
+## Contratos de Engenharia de Software
 
-<p align="left">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"/>
-  <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=asp.net&logoColor=white" alt="ASP.NET Core"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger"/>
-  <img src="https://img.shields.io/badge/NUnit-2E8B57?style=for-the-badge&logo=nunit&logoColor=white" alt="NUnit"/>
-  <img src="https://img.shields.io/badge/xUnit-00A2E8?style=for-the-badge&logo=xunit&logoColor=white" alt="xUnit"/>
-  <img src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white" alt="Azure DevOps"/>
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-</p>
+Todo sistema, biblioteca ou utilitário hospedado nesta organização é construído sob cinco restrições técnicas obrigatórias:
+
+1. **Soberania de Dados e Operação Local-First:** Os dados residem no disco local do usuário em formatos abertos, documentados e inspecionáveis (`SQLite` em modo WAL, estruturas binárias especificadas ou texto plano UTF-8), operando integralmente offline sem dependência de serviços proprietários em nuvem.
+2. **Orçamento Explícito de Recursos e Determinismo:** Controle rigoroso sobre posse de memória (alocadores estáticos, arenas e buffers limitados), ausência de *side effects* ocultos, propagação explícita de erros e previsibilidade de latência e consumo de I/O.
+3. **Integridade Verificável em Disco e Rede:** Operações críticas de persistência ou transporte utilizam transações atômicas, *Write-Ahead Logging* (WAL) e verificação determinística via *checksums* (`CRC-32` / `SHA-256`) contra corrupção parcial ou queda abrupta de energia.
+4. **Engenharia de Produção Aplicada ao Ciclo de Vida:** Eliminação de complexidade acidental, baixo acoplamento externo, versionamento semântico estrito (`SemVer 2.0.0`), registro obrigatório de mudanças (`CHANGELOG.md`) e suíte reproduzível de testes antes de qualquer release.
+5. **Rastreabilidade Teórica (`Academy → Systems`):** Todo componente de produção documenta explicitamente a linhagem matemática e computacional dos cursos da [FORSYD Academy](https://github.com/FORSYD-Academy) que fundamentam sua arquitetura.
 
 ---
 
-### 📁 Estrutura de Repositórios
+## Anatomia Padrão dos Repositórios
 
-Abaixo está uma visão geral dos repositórios planejados para esta organização.
+Para garantir consistência entre bibliotecas de baixo nível em C/Rust e ferramentas operacionais em Python, todo repositório publicado nesta organização adota a mesma estrutura base:
 
-| Repositório | Descrição | Principais Ferramentas |
-| :--- | :--- | :--- |
-| [ `math-exercises-csharp` ](https://www.google.com) | Exercícios de conceitos matemáticos implementados em C#, incluindo operações algébricas e cálculos científicos. | `C#`, `Math.NET Numerics`, `NUnit` |
-| [ `physics-exercises-csharp` ](https://www.google.com) | Exercícios e simulações de conceitos físicos, como mecânica e termodinâmica, usando C#. | `C#`, `NUnit`, `Physics.NET` |
-| [ `syntax-drills-csharp` ](https://www.google.com) | Exercícios práticos para reforçar a sintaxe, estruturas de dados e boas práticas de programação em C#. | `C#`, `NUnit`, `xUnit`, `MSTest` |
-| [ `csharp-web-apis` ](https://www.google.com) | Desenvolvimento de APIs RESTful robustas com C# e ASP.NET Core. | `ASP.NET Core`, `Entity Framework Core`, `Swagger`, `REST APIs` |
-| [ `csharp-backend-systems` ](https://www.google.com) | Sistemas backend robustos com foco em lógica de negócios e gerenciamento de dados. | `ASP.NET Core`, `Entity Framework Core`, `Dapper`, `SQL Server` |
-| [ `csharp-integration-projects` ](https://www.google.com) | Projetos demonstrando integração com serviços externos e mensageria. | `ASP.NET Core`, `RabbitMQ`, `MassTransit`, `gRPC`, `REST APIs` |
-| [ `csharp-microservices-architecture` ](https://www.google.com) | Desenvolvimento de aplicações corporativas baseadas em arquitetura de microsserviços com C# .NET. | `ASP.NET Core`, `Docker`, `Kubernetes`, `Ocelot`, `Consul` |
-| [ `csharp-security-best-practices` ](https://www.google.com) | Implementação de segurança, autenticação e autorização em APIs e sistemas backend com C#. | `ASP.NET Core Identity`, `OAuth2`, `JWT`, `Bcrypt` |
-| [ `csharp-database-connections` ](https://www.google.com) | Gerenciamento de conexões com bancos de dados relacionais e execução de consultas eficientes. | `Entity Framework Core`, `Dapper`, `SQL Server`, `PostgreSQL` |
-| [ `csharp-logging-and-monitoring` ](https://www.google.com) | Implementação de logging estruturado e monitoramento de aplicações backend. | `Serilog`, `NLog`, `ASP.NET Core Logging`, `Application Insights` |
-| [ `csharp-performance-optimization` ](https://www.google.com) | Técnicas de otimização de desempenho e uso eficiente de recursos em aplicações C#. | `BenchmarkDotNet`, `Memory Profilers`, `Caching`, `Asynchronous Programming` |
-| [ `csharp-testing-and-debugging` ](https://www.google.com) | Testes unitários, de integração e ferramentas de depuração para garantir a qualidade do código. | `xUnit`, `NUnit`, `Moq`, `Visual Studio Debugger` |
-| [ `csharp-devops-and-ci-cd` ](https://www.google.com) | Pipelines de CI/CD para automação de build, teste e deployment de aplicações .NET. | `Azure DevOps`, `GitHub Actions`, `Jenkins`, `Docker`, `Kubernetes` |
-| [ `csharp-command-line-tools` ](https://www.google.com) | Desenvolvimento de ferramentas de linha de comando (CLI) em C#. | `System.CommandLine`, `Spectre.Console` |
-| [ `csharp-documentation` ](https://www.google.com) | Geração de documentação para APIs e sistemas backend em C#. | `Swagger`, `XML Comments`, `DocFX` |
+```text
+<nome-do-repositorio>/
+ ├── SPEC.md             # Contrato técnico, formato binário/esquema e invariantes
+ ├── CHANGELOG.md        # Histórico versionado de alterações (SemVer 2.0.0)
+ ├── LICENSE             # Licença explícita de uso e distribuição
+ ├── src/                # Código-fonte modular com zero dependências ocultas
+ ├── tests/              # Suíte determinística de testes unitários, borda e falha
+ ├── benchmarks/         # Medições reproduzíveis de latência, throughput e memória
+ └── docs/               # Diagramas arquiteturais e guias de integração
+```
 
 ---
 
-### 🤝 Como Contribuir
+## Roteiro Técnico por Camada Arquitetural
 
-Sinta-se à vontade para explorar os repositórios, abrir *issues* ou sugerir melhorias. A colaboração é sempre bem-vinda!
+Os projetos abaixo constituem o mapa plurianual da organização, organizados em cinco camadas técnicas e alimentados de forma incremental:
+
+### Camada 1 — Núcleo de Memória e Primitivas de Sistema (`C` / `Rust`)
+
+| Repositório | Linhagem | Escopo Técnico e Entregável | Stack Base | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| `static-arena-allocators` | `T0-MEM-01` | Biblioteca portátil de alocadores determinísticos (`Arena`, `Pool`, `Bump` e `Ring Buffer`) para operação sem alocação dinâmica | `C99/C11` | `Na fila` |
+| `deterministic-error-trace` | `T1-CLC-01` · `T1-RST-01` | Biblioteca leve de propagação determinística de erros e diagnóstico contextual sem overhead de exceções | `C99` · `Rust (#![no_std])` | `Planejado` |
+| `fixed-point-numeric-core` | `T0-NUM-01` · `T9` | Aritmética de ponto fixo saturada e primitivas vetoriais determinísticas para ambientes sem FPU ou com restrição numérica | `C99` · `Rust` | `Planejado` |
+
+### Camada 2 — Motores de Dados Local-First e Persistência (`Python` / `C` / `Rust` / `SQLite`)
+
+| Repositório | Linhagem | Escopo Técnico e Entregável | Stack Base | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| `local-assessment-core` | `T4` | Motor *offline-first* para gestão de bancos de questões técnicas, renderização matemática e telemetria analítica de desempenho | `Python` · `SQLite` · `KaTeX` | `Em uso local` |
+| `wal-crc-storage-lib` | `T0-INT-01` · `T4` | Camada de escrita atômica em disco com *Write-Ahead Logging* (WAL), recuperação pós-falha e verificação `CRC-32` | `C99` · `Rust` | `Especificado` |
+| `btree-embedded-kv` | `T0-REC-01` · `T4` | Armazenamento chave-valor embarcado baseado em páginas fixas, *B+Tree* em disco e isolamento transacional ACID | `C` · `Rust` | `Planejado` |
+| `append-only-event-log` | `T4` · `T5` | Log imutável segmentado em disco para auditoria, telemetria e reconstrução determinística (*replay*) de estado | `Rust` | `Planejado` |
+
+### Camada 3 — Automação, Auditoria e Ferramentas CLI (`Python` / `Rust`)
+
+| Repositório | Linhagem | Escopo Técnico e Entregável | Stack Base | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| `curriculum-asset-pipeline` | `T0-ALG-01` | Automação determinística em lote para classificação, normalização de nomes e indexação estruturada de acervos documentais | `Python (stdlib)` · `SQLite` | `Em uso local` |
+| `repo-integrity-auditor` | `T0-GRF-01` · `T2-CMP-01` | Utilitário CLI para validação de estrutura de diretórios, grafos acíclicos de dependência, links internos e cabeçalhos YAML | `Python` · `Rust` | `Na fila` |
+| `deterministic-backup-cli` | `T0-INT-01` · `T7` | Ferramenta incremental de espelhamento local com verificação por hash criptográfico (`SHA-256`) e manifesto auditável | `Rust` | `Planejado` |
+
+### Camada 4 — Infraestrutura, Protocolos Binários e Sistemas Distribuídos (`C` / `Rust` / `Linux`)
+
+| Repositório | Linhagem | Escopo Técnico e Entregável | Stack Base | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| `zero-copy-binary-rpc` | `T5` | Protocolo compacto de enquadramento e serialização binária *zero-copy* sobre sockets TCP/Unix com detecção de corrupção | `Rust` · `C` | `Planejado` |
+| `linux-sandbox-runner` | `T3-SOP-01` · `T6` | Executor isolado de processos utilizando *namespaces*, *cgroups v2* e sistemas de arquivos em camadas no kernel Linux | `C` · `Linux` | `Planejado` |
+| `raft-consensus-engine` | `T5` · `T8` | Núcleo determinístico de replicação de estado e consenso distribuído tolerante a partições de rede | `Rust` | `Planejado` |
+
+### Camada 5 — Simulação Física, Tempo Real e Pesquisa Operacional (`C` / `C++` / `Rust` / `Python`)
+
+| Repositório | Linhagem | Escopo Técnico e Entregável | Stack Base | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| `rigidbody-6dof-solver` | `T10` · `T11` | Núcleo numérico com integradores simpléticos e RK4 para dinâmica de corpo rígido 6-DOF e mecânica orbital | `C++` · `Python` | `Planejado` |
+| `baremetal-rtos-kernel` | `T3-SOP-03` · `T17` | Escalonador determinístico preemptivo *bare-metal* sem alocação dinâmica, validado em emulação QEMU | `Rust (#![no_std])` · `C` | `Planejado` |
+| `operations-research-engine` | `T23` | Motor de programação linear, roteamento em grafos e análise de confiabilidade (`MTBF` / redundância `k-de-n`) | `Python` · `C` | `Planejado` |
+
+---
+
+## Ciclo de Maturidade dos Repositórios
+
+Cada repositório evolui por estágios explícitos de validação antes de receber exposição pública:
+
+```text
+[Planejado] ──► [Especificado] ──► [Em uso local] ──► [Publicado (v1.0+)] ──► [Manutenção LTS]
+```
+
+| Estágio | Critério Técnico de Transição |
+| :--- | :--- |
+| **`Planejado`** | Domínio e objetivo registrados no roteiro técnico de longo prazo. |
+| **`Especificado`** | `SPEC.md` redigido com contratos de entrada/saída, formatos de dados e modos de falha mapeados. |
+| **`Em uso local`** | Ferramenta funcional operando em ambiente real no disco local, em fase de refatoração e isolamento de dependências. |
+| **`Publicado (v1.0+)`** | Repositório público com documentação completa, exemplos reproduzíveis, `CHANGELOG.md` e suíte de testes determinística. |
+| **`Manutenção LTS`** | Artefato estável em produção, recebendo apenas correções críticas de integridade e compatibilidade. |
+
+---
+
+## Navegação no Ecossistema
+
+* **Currículo Técnico e Primeiros Princípios (`T0`–`T25`):** [github.com/FORSYD-Academy](https://github.com/FORSYD-Academy)
+* **Perfil Mestre e Formação Acadêmica:** [github.com/Yuri-Sidney-Forjaz](https://github.com/Yuri-Sidney-Forjaz)
