@@ -1,14 +1,33 @@
-<div align="center"> <a href="https://github.com/Yuri-Sidney-Forjaz"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1400&color=3FB950&center=true&vCenter=true&width=940&height=50&lines=FORSYD+Systems+%E2%80%94+Engenharia+de+Software+Determin%C3%ADstica;Motores+Local-First+%E2%80%A2+Sistemas+de+Baixo+N%C3%ADvel+%E2%80%A2+Automa%C3%A7%C3%A3o+CLI;Especifica%C3%A7%C3%A3o+Formal+%E2%86%92+C%C3%B3digo+Audit%C3%A1vel+%E2%86%92+Zero+Depend%C3%AAncias+Ocultas" alt="FORSYD Systems" /> </a> </div>
+<div align="center"> <a href="https://github.com/YuriSidneyForjaz"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1400&color=3FB950&center=true&vCenter=true&width=940&height=50&lines=FORSYD+Systems+%E2%80%94+Engenharia+de+Software+Determin%C3%ADstica;Motores+Local-First+%E2%80%A2+Sistemas+de+Baixo+N%C3%ADvel+%E2%80%A2+Automa%C3%A7%C3%A3o+CLI;Especifica%C3%A7%C3%A3o+Formal+%E2%86%92+C%C3%B3digo+Audit%C3%A1vel+%E2%86%92+Zero+Depend%C3%AAncias+Ocultas" alt="FORSYD Systems" /> </a> </div>
 
-<div align="center"> <img src="https://img.shields.io/badge/Arquitetura-Local--First%20%26%20Determin%C3%ADstica-238636?style=flat-square&labelColor=161B22" alt="Arquitetura Local-First" /> <img src="https://img.shields.io/badge/N%C3%BAcleo-C%20%C2%B7%20Rust%20%C2%B7%20Python%20%C2%B7%20SQLite-30363D?style=flat-square&labelColor=161B22" alt="Núcleo Tecnológico" /> <img src="https://img.shields.io/badge/Linhagem-FORSYD--Academy%20(T0--T25)-30363D?style=flat-square&labelColor=161B22" alt="Linhagem Curricular" /> <img src="https://img.shields.io/badge/Versionamento-SemVer%202.0.0-30363D?style=flat-square&labelColor=161B22" alt="SemVer" /> <a href="https://github.com/Yuri-Sidney-Forjaz"> <img src="https://img.shields.io/badge/Mantenedor-Yuri%20Sidney%20Forjaz-58A6FF?style=flat-square&labelColor=161B22&logo=github&logoColor=white" alt="Mantenedor" /> </a> </div>
+<div align="center"> <img src="https://img.shields.io/badge/Arquitetura-Local--First%20%26%20Determin%C3%ADstica-238636?style=flat-square&labelColor=161B22" alt="Arquitetura Local-First" /> <img src="https://img.shields.io/badge/N%C3%BAcleo-C%20%C2%B7%20Rust%20%C2%B7%20Python%20%C2%B7%20SQLite-30363D?style=flat-square&labelColor=161B22" alt="Núcleo Tecnológico" /> <img src="https://img.shields.io/badge/Linhagem-FORSYD--Academy%20(T0--T25)-30363D?style=flat-square&labelColor=161B22" alt="Linhagem Curricular" /> <img src="https://img.shields.io/badge/Versionamento-SemVer%202.0.0-30363D?style=flat-square&labelColor=161B22" alt="SemVer" /> <a href="https://github.com/YuriSidneyForjaz"> <img src="https://img.shields.io/badge/Mantenedor-Yuri%20Sidney%20Forjaz-3FB950?style=flat-square&labelColor=161B22&logo=github&logoColor=white" alt="Mantenedor" /> </a> </div>
 
 <br>
 
 # FORSYD Systems
 
-Organização dedicada ao projeto e implementação de software de engenharia, motores de armazenamento *local-first*, protocolos binários, ferramentas de auditoria e núcleos de simulação numérica construídos para operação determinística e longevidade de código. Idealizada e mantida por [Yuri Sidney Forjaz](https://github.com/Yuri-Sidney-Forjaz).
+Organização dedicada ao projeto e implementação de software de engenharia, motores de armazenamento *local-first*, protocolos binários, ferramentas de auditoria e infraestrutura construídos para operação determinística e longevidade de código. Idealizada e mantida por [Yuri Sidney Forjaz](https://github.com/YuriSidneyForjaz).
 
-> \[!NOTE\] **Fronteira Arquitetural no Ecossistema:** Enquanto a [FORSYD Academy](https://github.com/FORSYD-Academy) concentra o currículo formal e as implementações didáticas dos primeiros princípios (`T0`–`T25`), a **FORSYD Systems** reúne bibliotecas reutilizáveis, motores de persistência e ferramentas voltadas à aplicação operacional. Cada repositório é publicado publicamente apenas após atingir estabilidade de especificação e cobertura determinística de testes.
+> \[!NOTE\] **Fronteira Arquitetural no Ecossistema:** Enquanto a [FORSYD Academy](https://github.com/FORSYD-Academy) concentra o currículo formal e as implementações didáticas dos primeiros princípios (`T0`–`T25`) e a [FORSYD Labs](https://github.com/FORSYD-Labs) reúne computação científica e sistemas ciberfísicos, a **FORSYD Systems** foca em bibliotecas reutilizáveis de sistema, persistência em disco e ferramentas de infraestrutura. Cada repositório é publicado apenas após atingir estabilidade de especificação e cobertura determinística de testes.
+
+---
+
+## Posição no Ecossistema FORSYD
+
+```text
+                       [ FORSYD-Academy ]
+             Fundamentos, Provas e Currículo (T0–T25)
+                        /              \
+                       v                v
+          [ FORSYD-Systems ]        [ FORSYD-Labs ]
+   Software Local-First, Dados,   Simulação Física, DSP/SDR,
+   Protocolos Binários e CLI      Bare-Metal, Controle e PO
+
+                               │
+                               ▼
+                       [ FORSYD-Field ]
+         Estudos Dirigidos • Drills • Protótipos Pessoais
+```
 
 ---
 
@@ -43,7 +62,7 @@ Para garantir consistência entre bibliotecas de baixo nível em C/Rust e ferram
 
 ## Roteiro Técnico por Camada Arquitetural
 
-Os projetos abaixo constituem o mapa plurianual da organização, organizados em cinco camadas técnicas e alimentados de forma incremental:
+Os projetos abaixo constituem o mapa plurianual da organização, organizados em quatro camadas técnicas e alimentados de forma incremental:
 
 ### Camada 1 — Núcleo de Memória e Primitivas de Sistema (`C` / `Rust`)
 
@@ -78,14 +97,6 @@ Os projetos abaixo constituem o mapa plurianual da organização, organizados em
 | `linux-sandbox-runner` | `T3-SOP-01` · `T6` | Executor isolado de processos utilizando *namespaces*, *cgroups v2* e sistemas de arquivos em camadas no kernel Linux | `C` · `Linux` | `Planejado` |
 | `raft-consensus-engine` | `T5` · `T8` | Núcleo determinístico de replicação de estado e consenso distribuído tolerante a partições de rede | `Rust` | `Planejado` |
 
-### Camada 5 — Simulação Física, Tempo Real e Pesquisa Operacional (`C` / `C++` / `Rust` / `Python`)
-
-| Repositório | Linhagem | Escopo Técnico e Entregável | Stack Base | Status |
-| :--- | :--- | :--- | :--- | :--- |
-| `rigidbody-6dof-solver` | `T10` · `T11` | Núcleo numérico com integradores simpléticos e RK4 para dinâmica de corpo rígido 6-DOF e mecânica orbital | `C++` · `Python` | `Planejado` |
-| `baremetal-rtos-kernel` | `T3-SOP-03` · `T17` | Escalonador determinístico preemptivo *bare-metal* sem alocação dinâmica, validado em emulação QEMU | `Rust (#![no_std])` · `C` | `Planejado` |
-| `operations-research-engine` | `T23` | Motor de programação linear, roteamento em grafos e análise de confiabilidade (`MTBF` / redundância `k-de-n`) | `Python` · `C` | `Planejado` |
-
 ---
 
 ## Ciclo de Maturidade dos Repositórios
@@ -109,4 +120,6 @@ Cada repositório evolui por estágios explícitos de validação antes de receb
 ## Navegação no Ecossistema
 
 * **Currículo Técnico e Primeiros Princípios (`T0`–`T25`):** [github.com/FORSYD-Academy](https://github.com/FORSYD-Academy)
-* **Perfil Mestre e Formação Acadêmica:** [github.com/Yuri-Sidney-Forjaz](https://github.com/Yuri-Sidney-Forjaz)
+* **Computação Científica e Sistemas Ciberfísicos:** [github.com/FORSYD-Labs](https://github.com/FORSYD-Labs)
+* **Prática, Estudos Dirigidos e Protótipos Pessoais:** [github.com/FORSYD-Field](https://github.com/FORSYD-Field)
+* **Perfil Mestre e Formação Acadêmica:** [github.com/YuriSidneyForjaz](https://github.com/YuriSidneyForjaz)
